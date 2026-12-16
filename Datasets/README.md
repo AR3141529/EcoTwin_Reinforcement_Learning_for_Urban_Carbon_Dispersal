@@ -1,1 +1,1 @@
-This folder contains all the necessary details of the datasets that were considered or worked on overall.
+This folder contains all the necessary details of the datasets that were considered or worked on overall. This is a collaboration based project which means there are multiple collaborators to this project overall.

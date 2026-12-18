@@ -170,16 +170,7 @@ Dataset selection will consider availability, geographical coverage, temporal re
 9. Integration and Testing
 10. Final Documentation and Presentation
 
-## 8. GitHub Collaboration Plan
-
-- Maintain a common GitHub repository.
-- Each member works on a separate branch.
-- Commit meaningful project changes regularly.
-- Use Pull Requests to submit individual contributions.
-- Review and merge completed work into the agreed team branch.
-- Maintain updated documentation and project files.
-
-## 9. Final Project Deliverables
+## 8. Final Project Deliverables
 
 - Source code and notebooks.
 - Raw and processed datasets.
@@ -193,7 +184,7 @@ Dataset selection will consider availability, geographical coverage, temporal re
 - Presentation slides.
 - Final project demonstration.
 
-## 10. Expected Outcome
+## 9. Expected Outcome
 
 The final system will demonstrate how a simplified urban digital twin combined with Reinforcement Learning can explore strategies for reducing simulated urban carbon emissions.
 

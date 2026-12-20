@@ -182,12 +182,4 @@ Dataset selection will consider availability, geographical coverage, temporal re
 - Project documentation.
 - Final project report.
 - Presentation slides.
-- Final project demonstration.
-
-## 9. Expected Outcome
-
-The final system will demonstrate how a simplified urban digital twin combined with Reinforcement Learning can explore strategies for reducing simulated urban carbon emissions.
-
-The project will provide visual comparisons between baseline conditions and RL-based interventions through an interactive dashboard.
-
-**Note:** The simulation results represent model-based experiments and should not be interpreted as verified real-world emission reductions.
+- Final project demonstration will be in the presentation ppt formate and also the thing is clear we need to make a video for the demonstration of our work aswell

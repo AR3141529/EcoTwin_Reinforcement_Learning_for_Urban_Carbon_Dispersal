@@ -147,17 +147,9 @@ The system will compare baseline conditions with RL-based interventions and visu
 | Deep Learning Backend | PyTorch |
 | Dashboard | Streamlit |
 | Development | Google Colab, VS Code |
-| Version Control | Git, GitHub |
+| Version Control | Git, GitHub 
 
-## 6. Dataset Sources
-
-1. **Our World in Data:** CO₂ and greenhouse gas emission data.
-2. **EDGAR:** Gridded and sector-wise emission data.
-3. **Open-Meteo:** Historical weather information, including wind speed, wind direction, and temperature.
-
-Dataset selection will consider availability, geographical coverage, temporal resolution, and suitability for the simulation.
-
-## 7. Proposed Project Workflow
+## 6. Proposed Project Workflow
 
 1. Data Collection
 2. Data Preprocessing
@@ -170,7 +162,7 @@ Dataset selection will consider availability, geographical coverage, temporal re
 9. Integration and Testing
 10. Final Documentation and Presentation
 
-## 8. Final Project Deliverables
+## 7. Final Project Deliverables
 
 - Source code and notebooks.
 - Raw and processed datasets.

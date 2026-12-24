@@ -149,20 +149,7 @@ The system will compare baseline conditions with RL-based interventions and visu
 | Development | Google Colab, VS Code |
 | Version Control | Git, GitHub 
 
-## 6. Proposed Project Workflow
-
-1. Data Collection
-2. Data Preprocessing
-3. Exploratory Data Analysis
-4. Urban Digital Twin Development
-5. Reinforcement Learning Environment
-6. PPO Model Training
-7. Baseline and RL Evaluation
-8. Dashboard Development
-9. Integration and Testing
-10. Final Documentation and Presentation
-
-## 7. Final Project Deliverables
+## 6. Final Project Deliverables
 
 - Source code and notebooks.
 - Raw and processed datasets.

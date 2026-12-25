@@ -134,22 +134,7 @@ The system will compare baseline conditions with RL-based interventions and visu
 
 **Expected Outcome:** Integrated project, dashboard, documentation, final report, PPT, and demo.
 
-## 5. Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Processing | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn, Plotly |
-| Machine Learning | Scikit-learn |
-| Reinforcement Learning | Gymnasium, Stable-Baselines3 |
-| RL Algorithm | PPO |
-| Deep Learning Backend | PyTorch |
-| Dashboard | Streamlit |
-| Development | Google Colab, VS Code |
-| Version Control | Git, GitHub 
-
-## 6. Final Project Deliverables
+## 5. Final Project Deliverables
 
 - Source code and notebooks.
 - Raw and processed datasets.

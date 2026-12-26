@@ -1,1 +1,1 @@
-This folder contains all the codes used in this project that means all the codes and files written and built for this.
+This folder is for the codes used or considered throughout the project done by the members of this project.

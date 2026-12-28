@@ -103,18 +103,3 @@ The system will compare baseline conditions with RL-based interventions and visu
 - Define states, actions, and reward functions.
 - Implement the initial RL environment.
 
-**Expected Outcome:** Prepared datasets, initial EDA results, and a working simulation environment.
-
-### Week 3 – RL Training and Evaluation
-**December 28, 2026 – January 3, 2027**
-
-- Complete data preprocessing and EDA.
-- Analyze emission patterns.
-- Integrate prepared data with the simulation.
-- Train the PPO Reinforcement Learning agent.
-- Test different intervention strategies.
-- Develop baseline simulation.
-- Compare baseline and RL-based results.
-- Generate performance graphs.
-
-**Expected Outcome:** Trained RL model, evaluation results, and comparison visualizations.

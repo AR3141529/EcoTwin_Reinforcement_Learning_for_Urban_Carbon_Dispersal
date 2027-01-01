@@ -1,0 +1,4 @@
+controller,reward,mean_queue,co2_kg,wait_s_per_junction_visit,throughput,sensitive_conc
+Fixed-time (20s green),-426.457,5.767,5998.144,11.515,158346.067,2.45
+Longest-queue rule,-421.292,5.687,5996.29,11.472,158563.2,2.462
+PPO agent,-392.112,5.013,5755.477,10.159,159836.333,2.378

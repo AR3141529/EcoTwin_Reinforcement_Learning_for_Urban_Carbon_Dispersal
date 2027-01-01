@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Large raw datasets and archives
+*.zip
+*.nc
+city_hour.csv
+city_day.csv
+station_hour.csv
+station_day.csv
+stations.csv

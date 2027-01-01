@@ -1,0 +1,4 @@
+Metric,Baseline,PPO,Reduction (%)
+CO2 Reduction,5998.144,5755.477,4.05
+Waiting Time Reduction,11.515,10.159,11.78
+Queue Reduction,5.767,5.013,13.07

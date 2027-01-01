@@ -1,4 +1,10 @@
-# EcoTwin Project Verification
+> Update: 1 January 2027
+>
+> The earlier results below relate to the previous 2x2
+> simulation. The updated 10x10 simulation achieves
+> 4.05% CO2 reduction, 11.78% waiting-time reduction,
+> and 13.07% queue reduction against the fixed-time
+> baseline. Historical Delhi wind data is now integrated.# EcoTwin Project Verification
 
 ## Completed Work
 - CO2 emission and air-quality dataset collection.
